@@ -1,6 +1,6 @@
 ## Welcome
 
-This is the Wiki space of the project "XSK"
+This is the Wiki space of the project "Kronos"
 
 ### Mission
 
@@ -16,11 +16,11 @@ Provide XS Classic compatibility development tools and runtime stack for existin
 
 ### Development
  
-* Project Home: GitHub - https://github.com/SAP/xsk/
-* CI: GitHub Actions - https://github.com/SAP/xsk/actions
-* Backlog: GitHub Issues - https://github.com/sap/xsk/issues
-* Documentation: GitHub Wiki - https://github.com/SAP/xsk/wiki
-* Dev Process: GitHub Kanban - https://github.com/SAP/xsk/projects/1
+* Project Home: GitHub - https://github.com/codbex/codbex-kronos
+* CI: GitHub Actions - https://github.com/codbex/codbex-kronos/actions
+* Backlog: GitHub Issues - https://github.com/codbex/codbex-kronos/issues
+* Documentation: GitHub Wiki - https://github.com/codbex/codbex-kronos/wiki
+* Dev Process: GitHub Kanban - https://github.com/codbex/codbex-kronos/projects
 * Slack channel: https://eclipse-dirigible.slack.com/archives/C01MV5PCF7X
 
 ### Project
@@ -69,13 +69,13 @@ Provide XS Classic compatibility development tools and runtime stack for existin
 
 * [Samples](Samples)
   * non-HDI related
-    * [hdb-simple](/SAP/xsk/tree/main/samples/hdb-simple)
-    * [xsjs-simple](/SAP/xsk/tree/main/samples/xsjs-simple)
-    * [products](/SAP/xsk/tree/main/samples/products)
+    * [hdb-simple](/codbex/codbex-kronos/tree/main/samples/hdb-simple)
+    * [xsjs-simple](/codbex/codbex-kronos/tree/main/samples/xsjs-simple)
+    * [products](/codbex/codbex-kronos/tree/main/samples/products)
   * HDI related
-    * [hdi-simple](/SAP/xsk/tree/main/samples/hdi-simple)
-    * [hdi-ext](/SAP/xsk/tree/main/samples/hdi-ext)
-    * [hdi-cube](/SAP/xsk/tree/main/samples/hdi-cube)
+    * [hdi-simple](/codbex/codbex-kronos/tree/main/samples/hdi-simple)
+    * [hdi-ext](/codbex/codbex-kronos/tree/main/samples/hdi-ext)
+    * [hdi-cube](/codbex/codbex-kronos/tree/main/samples/hdi-cube)
 
 ### Infrastructure
 
