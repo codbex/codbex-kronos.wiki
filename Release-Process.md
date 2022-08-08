@@ -46,9 +46,9 @@ Release
 1. Change Version for Release:
 
     ```
-    mvn versions:set -DnewVersion=1.0.0
+    mvn versions:set -DnewVersion=0.1.0
     git add .
-    git commit -m "version set to 1.0.0 for release"
+    git commit -m "version set to 0.1.0 for release"
     git push --set-upstream origin update-release-version
     ```
 
@@ -67,8 +67,8 @@ Release
 1. Trigger GitHub Release Action:
 
     ```
-    git tag v1.0.0
-    git push origin v1.0.0
+    git tag v0.1.0
+    git push origin v0.1.0
     ```
 
     > _**Note:** Check https://status.maven.org/ before triggering the release! There could be a **maintenance** going on during the build, if that's the case, usually the `Publish packages to Maven Central` step will fail with **405 Not Allowed**._
@@ -83,9 +83,9 @@ Release
 1. Change Version for Development:
 
     ```
-    mvn versions:set -DnewVersion=2.0.0-SNAPSHOT
+    mvn versions:set -DnewVersion=1.0.0-SNAPSHOT
     git add .
-    git commit -m "version set to 2.0.0-SNAPSHOT for Development"
+    git commit -m "version set to 1.0.0-SNAPSHOT for Development"
     git push --set-upstream origin update-development-version
     ```
 
