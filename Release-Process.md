@@ -83,9 +83,9 @@ Release
 1. Change Version for Development:
 
     ```
-    mvn versions:set -DnewVersion=1.0.0-SNAPSHOT
+    mvn versions:set -DnewVersion=0.2.0-SNAPSHOT
     git add .
-    git commit -m "version set to 1.0.0-SNAPSHOT for Development"
+    git commit -m "version set to 0.2.0-SNAPSHOT for Development"
     git push --set-upstream origin update-development-version
     ```
 
