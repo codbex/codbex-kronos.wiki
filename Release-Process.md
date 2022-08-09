@@ -56,7 +56,7 @@ Release
 
 1. **_Close_** and **_Release_** the uploaded content to Maven Central:
 
-    Login to: https://oss.sonatype.org/#stagingRepositories
+    Login to: https://s01.oss.sonatype.org/#stagingRepositories
   
     - Close
     - Release
