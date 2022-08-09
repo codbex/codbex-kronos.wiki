@@ -49,19 +49,6 @@ Release
     mvn versions:set -DnewVersion=0.1.0
     git add .
     git commit -m "version set to 0.1.0 for release"
-    git push --set-upstream origin update-release-version
-    ```
-
-1. Create Pull Request
-
-    To open new Pull Request, go to: https://github.com/SAP/xsk/pull/new/update-release-version
-
-    > _**Note:** Wait for the Pull Request to be merged, before triggering the **Release** action._
-
-    ```
-    git checkout main
-    git pull
-    git branch -D update-release-version
     ```
 
 1. Trigger GitHub Release Action:
@@ -73,12 +60,12 @@ Release
 
     > _**Note:** Check https://status.maven.org/ before triggering the release! There could be a **maintenance** going on during the build, if that's the case, usually the `Publish packages to Maven Central` step will fail with **405 Not Allowed**._
 
-1. Create branch for Pull Request:
+1. **_Close_** and **_Release_** the uploaded content to Maven Central:
 
-    ```
-    git pull
-    git checkout -b update-development-version
-    ```
+    Login to: https://oss.sonatype.org/#stagingRepositories
+  
+    - Close
+    - Release
 
 1. Change Version for Development:
 
@@ -87,15 +74,6 @@ Release
     git add .
     git commit -m "version set to 0.2.0-SNAPSHOT for Development"
     git push --set-upstream origin update-development-version
-    ```
-
-1. Create Pull Request
-
-    To open new Pull Request, go to: https://github.com/SAP/xsk/pull/new/update-development-version
-
-    ```
-    git checkout main
-    git branch -D update-development-version
     ```
 
 How-to
