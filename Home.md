@@ -20,8 +20,8 @@ Provide XS Classic compatibility development tools and runtime stack for existin
 * CI: GitHub Actions - https://github.com/codbex/codbex-kronos/actions
 * Backlog: GitHub Issues - https://github.com/codbex/codbex-kronos/issues
 * Documentation: GitHub Wiki - https://github.com/codbex/codbex-kronos/wiki
-* Dev Process: GitHub Kanban - https://github.com/codbex/codbex-kronos/projects
-* Slack channel: https://eclipse-dirigible.slack.com/archives/C01MV5PCF7X
+* Dev Process: GitHub Projects - https://github.com/codbex/codbex-kronos/projects
+* Slack channel: https://eclipse-dirigible.slack.com/archives/C03SU1HAVST
 
 ### Project
 
