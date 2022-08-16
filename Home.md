@@ -30,6 +30,8 @@ Provide XS Classic compatibility development tools and runtime stack for existin
 
 ### Architecture
 
+* [HDB Related Artefacts](HDB Related Artefacts)
+
 * [Parsers](Parsers)
   * hdb related artefacts
     * [hdbtable](Parser-hdbtable)
