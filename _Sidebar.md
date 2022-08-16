@@ -13,5 +13,5 @@
 * [Trial Landscape](Trial-Landscape)
 * [Release Process](Release-Process)
 * [Release Notes](Release-Notes)
-## Troubleshooting guide
+## Troubleshooting Guide
 * [Guide](Troubleshooting-Guide)
