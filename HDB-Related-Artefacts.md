@@ -7,7 +7,6 @@
 - [hdbdd](https://github.com/codbex/codbex-kronos/wiki/hdbdd)
 - [hdbsynonym](https://github.com/codbex/codbex-kronos/wiki/hdbsynonym)
 - [hdbsequence](https://github.com/codbex/codbex-kronos/wiki/hdbsequence)
-
 - [hdbtabletype](https://github.com/codbex/codbex-kronos/wiki/hdbtabletype)
 - [hdbstructure](https://github.com/codbex/codbex-kronos/wiki/hdbstructure)
 - [hdbcalculationview](https://github.com/codbex/codbex-kronos/wiki/hdbcalculationview)
