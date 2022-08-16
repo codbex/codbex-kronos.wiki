@@ -1,10 +1,11 @@
-## [Home](https://github.com/SAP/xsk/wiki/)
+## [Home](https://github.com/codbex/codbex-kronos/wiki)
 ## Project
 * [Readiness](Readiness)
 * [Limitations](Limitations)
 ## Architecture
-* [Parsers](Parsers)
-* [API](API)
+* [HDB Related Artefacts](HDB-Related-Artefacts)
+* [XS Related Artefacts](XS-Related-Artefacts)
+* [XSJS APIs](XSJS-APIs)
 * [Samples](Samples)
 ## Tips & Tricks
 * [Cheat Sheet](cheat-sheet)
