@@ -31,11 +31,8 @@ Provide XS Classic compatibility development tools and runtime stack for existin
 ### Architecture
 
 * [HDB Related Artefacts](HDB-Related-Artefacts)
-
 * [XS Related Artefacts](XS-Related-Artefacts)
-
 * [XSJS APIs](XSJS-APIs)
-
 * [Samples](Samples)
 
 ### Infrastructure
