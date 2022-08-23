@@ -44,7 +44,7 @@ Exception will be thrown if a property is defined more than once in the *.hdbtab
 #### Modules
 
 - ANTLR Parser
-> https://github.com/codbex/codbex-kronos/tree/main/modules/parsers/parser-hdbtable
+> https://github.com/codbex/codbex-kronos/tree/main/modules/parsers/parser-hdbtable/src/main
 
 - Data Structure Parser
 > https://github.com/codbex/codbex-kronos/tree/main/modules/engines/engine-hdb/src/main/java/com/codbex/kronos/hdb/ds/parser/hdbtable
