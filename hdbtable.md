@@ -59,9 +59,3 @@ Exception will be thrown if a property is defined more than once in the *.hdbtab
 
 #### Integration Tests
 > https://github.com/codbex/codbex-kronos/tree/main/integration-tests/engine-hdb/src/test/java/com/codbex/kronos/integration/tests/hdb/ds/itest/hdbtable
-
-
-
-
-
-
