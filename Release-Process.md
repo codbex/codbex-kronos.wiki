@@ -42,6 +42,7 @@ Release
     mvn versions:set -DnewVersion=0.1.0
     git add .
     git commit -m "version set to 0.1.0 for release"
+    git push
     ```
 
 1. Trigger GitHub Release Action:
