@@ -34,7 +34,6 @@ Release
 
     ```
     git pull
-    git checkout -b update-release-version
     ```
 
 1. Change Version for Release:
