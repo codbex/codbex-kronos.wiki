@@ -74,7 +74,7 @@ response.println("Invocation count: " +session.getInvocationCount());
 | hasAppPrivilege(privilegeName) | Checks whether the logged-on user has a specified application privilege. |    ✅    |
 | hasSystemPrivilege(privilegeName) | Checks whether the logged-on user has a specified system privilege. |    ✅    |
 
-#### Unit Tests
+#### Unit Tests :warning:
 
 > https://github.com/codbex/codbex-kronos/tree/main/modules/engines/engine-xsjs/src/test/resources/META-INF/dirigible/test/kronos/session
 
