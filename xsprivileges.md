@@ -10,7 +10,7 @@ The information on how to develop and transform a design-time xsprivileges objec
 
 #### Example Artifact Syntax
 ```json
-{
+{
      "privileges" :
           [
                { "name" : "Execute", "description" : "Basic execution privilege" },
