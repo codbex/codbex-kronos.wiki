@@ -1,18 +1,20 @@
 ## $.response API
 
-Represents the HTTP response currently being populated. This API is used for returning a result response to the xsk HTTP service caller.
+Represents the HTTP response currently being populated. 
 
 ### Reference
 
-* SAP Help
+This API is used for returning a result response to the kronos HTTP service caller.
+
+#### SAP Help
 
 > https://help.sap.com/doc/3de842783af24336b6305a3c0223a369/2.0.03/en-US/$.web.WebResponse.html
 
-* Module
+#### Module
 
-> https://github.com/SAP/xsk/blob/main/modules/api/api-xsjs/src/main/resources/META-INF/dirigible/xsk/web
+> https://github.com/codbex/codbex-kronos/tree/main/modules/api/api-xsjs/src/main/resources/META-INF/dirigible/kronos/web
 
-* Sample usage:
+#### Sample Usage
 
 ```javascript
 // array of cars and their colors
@@ -61,7 +63,7 @@ if ($.request.method === $.net.http.GET) {
 }
 ```
 
-* Coverage
+#### Coverage
 
 | Members      | Description                                            | Status |
 |--------------|--------------------------------------------------------|:--------:|
@@ -78,17 +80,13 @@ if ($.request.method === $.net.http.GET) {
 | setBody()  | Sets the body of the entity.                                    |    ✅   |
 | followUp() | Enable running a follow up job that executes in the background. |    ✅   |
 
-* Issues
+#### Unit Tests ⚠️ 
 
-> https://github.com/SAP/xsk/issues/13
+> https://github.com/codbex/codbex-kronos/tree/main/modules/engines/engine-xsjs/src/test/resources/META-INF/dirigible/test/kronos/response
 
-* Unit Tests ⚠️ 
+#### Integration Tests ❌
 
-> https://github.com/SAP/xsk/tree/main/modules/engines/engine-xsjs/src/test/resources/test/xsk/response/response.xsjs
-
-* Integration Tests ❌
-
-### Wiki icons legend
+#### Wiki icons legend
 
 ✅ - Feature implemented and working as supposed. <br />
 :warning: - Feature partially implemented and needs to be finished. <br />
