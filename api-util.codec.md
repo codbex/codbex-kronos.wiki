@@ -1,16 +1,18 @@
 ## $.util.codec API
- Represents the codec namespace with its fields.
+
+Represents the codec namespace with its fields.
+
 ### Reference
 
-* SAP Help
+#### SAP Help
 
 > https://help.sap.com/doc/3de842783af24336b6305a3c0223a369/2.0.03/en-US/$.util.codec.html
 
-* Module
+#### Module
 
-> https://github.com/SAP/xsk/tree/main/modules/api/api-xsjs/src/main/resources/META-INF/dirigible/xsk/util/codec
+> https://github.com/codbex/codbex-kronos/tree/main/modules/api/api-xsjs/src/main/resources/META-INF/dirigible/kronos/util/codec
 
-* Sample usage:
+#### Sample Usage
 ```javascript
 var codec = $.util.codec;
 var util = $.util;
@@ -51,7 +53,9 @@ $.response.setBody(resultHex + "\n" + resultBase );
 
 ```
 
-* Methods
+#### Coverage 
+
+- Methods
 
 | Members      | Description                                            |Type |
 |--------------|--------------------------------------------------------|:--------:|
@@ -60,20 +64,15 @@ $.response.setBody(resultHex + "\n" + resultBase );
 | encodeBase64(data) | Encodes data into Base64. |  String |
 | encodeHex(data)| Encodes data into hexadecimal format.    |   String   |
 
+#### Unit Tests ⚠️ 
 
-* Issues
+> https://github.com/codbex/codbex-kronos/tree/main/modules/engines/engine-xsjs/src/test/resources/META-INF/dirigible/test/kronos/util/codec
 
-> https://github.com/SAP/xsk/issues/21
-
-* Unit Tests 
-
-> https://github.com/SAP/xsk/blob/main/modules/engines/engine-xsjs/src/test/resources/test/xsk/util/codec/codec.xsjs
-
-* Integration Tests ❌
+#### Integration Tests ❌
 
 ### Wiki icons legend
 
 ✅ - Feature implemented and working as supposed. <br />
-:warning: - Feature partially implemented and needs to be finished. <br />
+⚠️ - Feature partially implemented and needs to be finished. <br />
 ❌ - Feature not implemented yet.
 
