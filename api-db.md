@@ -1,30 +1,26 @@
-
 ## $.db API
 
-Namespace for HANA database access
+Namespace for HANA database access.
 
 ### Reference
 
-* SAP Help
+Allows for the seamless consumption of HANA database artifacts.
+
+#### SAP Help
 
 > https://help.sap.com/doc/3de842783af24336b6305a3c0223a369/2.0.03/en-US/$.db.html
 
-* Module
+#### Module
 
-> https://github.com/SAP/xsk/tree/main/modules/api/api-xsjs/src/main/resources/xsk/db
+> https://github.com/codbex/codbex-kronos/tree/main/modules/api/api-xsjs/src/main/resources/META-INF/dirigible/kronos/db
 
-* Sample usage:
+#### Sample Usage
 
 ```javascript
 var db = $.db;
 
 var response = $.response;
-
-  
-
 var tableName =  "USERS";
-
-  
 
 try  {
 
@@ -70,23 +66,23 @@ try  {
 
 }
 ```
-* Unit Tests ✅
+#### Unit Tests ✅
 
 > 
 
-* Integration Tests ❌
+#### Integration Tests ❌
 
 > 
 
-### Coverage
+#### Coverage
 
-#### $.db
+- $.db
 
 | Method      | Description                                            | Status |
 |--------------|--------------------------------------------------------|:--------:|
 | getConnection()         | Returns a connection to the database        |   ✅   |
 
-#### $.db.Connection
+- $.db.Connection
 
 | Method| Description                                            | Status |
 |--------------|--------------------------------------------------------|:--------:|
@@ -98,7 +94,7 @@ try  {
 | rollback()| Rolls back the changes.                        |     ✅  |
 | setAutoCommit(enable)| Changes the auto-commit flag of the connection                        |     ✅   |
 
-#### $.db.CallableStatement
+- $.db.CallableStatement
 
 | Method      | Description                                            | Status |
 |--------------|--------------------------------------------------------|:--------:|
@@ -146,8 +142,7 @@ try  {
 | setTimestamp(index, value, format)         | Sets a Timestamp parameter used for TIMESTAMP parameter types        |    ✅   |
 | setTinyInt(index, value)         | Sets an integer parameter used for TINYINT parameter types        |    ✅   |
 
-#### $.db.ParameterMetaData
-
+- $.db.ParameterMetaData
 
 | Method| Description                                            | Status |
 |--------------|--------------------------------------------------------|:--------:|
@@ -162,7 +157,7 @@ try  {
 | isNullable(index) | Checks if the specified parameter is nullable                              |    ✅   |
 | isSigned(index) | Checks if the specified parameter is signed                              |    ✅   |
 
-#### $.db.PreparedStatement
+- $.db.PreparedStatement
 
 | Method| Description                                            | Status |
 |--------------|--------------------------------------------------------|:--------:|
@@ -199,7 +194,7 @@ try  {
 | setTimestamp(columnIndex, value, format) | Sets a Timestamp parameter used for TIMESTAMP column types                              |    ✅   |
 | setTinyInt(columnIndex, value) | Sets an integer parameter used for TINYINT column types                              |    ✅   |
 
-#### $.db.ResultSet
+- $.db.ResultSet
 
 | Method| Description                                            | Status |
 |--------------|--------------------------------------------------------|:--------:|
@@ -225,7 +220,7 @@ try  {
 | isClosed() |Checks if the ResultSet is closed.                              |    ✅   |
 | next() | Fetches the next row                              |    ✅   |
 
-#### $.db.ResultSetMetaData
+- $.db.ResultSetMetaData
 
 | Method| Description                                            | Status |
 |--------------|--------------------------------------------------------|:--------:|
@@ -240,7 +235,7 @@ try  {
 | getScale(columnIndex) | Returns the scale of the specified column                              |    ✅  |
 | getTableName(columnIndex) | Returns the table name for the specified column                              |    ✅  |
 
-### Wiki icons legend
+#### Wiki icons legend
 
 ✅ - Feature implemented and working as supposed. <br />
 :warning: - Feature partially implemented and needs to be finished. <br />
