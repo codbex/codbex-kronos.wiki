@@ -2,7 +2,7 @@
 This object type represents a database function.
 
 ### Reference
-The information on how to develop the design-time data-persistence function model for a Kronos application.
+The information on how to develop the design-time data-persistence table function model for a Kronos application.
 
 #### SAP Help
 
@@ -29,9 +29,6 @@ END;
 
 #### Modules
 
-- ANTLR Parser
-> https://github.com/codbex/codbex-kronos/tree/main/modules/parsers/parser-hdbtablefunction/src/main
-
 - Data Structure Parser
 > https://github.com/codbex/codbex-kronos/tree/main/modules/engines/engine-hdb/src/main/java/com/codbex/kronos/hdb/ds/parser/hdbtablefunction
 
@@ -39,7 +36,6 @@ END;
 > https://github.com/codbex/codbex-kronos/tree/main/modules/engines/engine-hdb/src/main/java/com/codbex/kronos/hdb/ds/processors/function
 
 #### Unit Tests
-> https://github.com/codbex/codbex-kronos/tree/main/modules/parsers/parser-hdbtablefunction/src/test
 > https://github.com/codbex/codbex-kronos/tree/main/modules/engines/engine-hdb/src/test/java/com/codbex/kronos/hdb/ds/parser/hdbtablefunction
 > https://github.com/codbex/codbex-kronos/tree/main/modules/engines/engine-hdb/src/test/java/com/codbex/kronos/hdb/ds/processors/function
 
