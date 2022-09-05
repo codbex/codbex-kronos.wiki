@@ -4,15 +4,15 @@ HTTP(s) destination that holds metadata, for example: host, port, useSSL. The de
 
 ### Reference
 
-* SAP Help
+#### SAP Help
 
 > https://help.sap.com/doc/3de842783af24336b6305a3c0223a369/2.0.03/en-US/$.net.http.Destination.html
 
-* Module
+#### Module
 
-> https://github.com/SAP/xsk/tree/main/modules/api/api-xsjs/src/main/resources/xsk/http
+> https://github.com/codbex/codbex-kronos/tree/main/modules/api/api-xsjs/src/main/resources/META-INF/dirigible/kronos/http
 
-* Sample usage:
+#### Sample Usage
 
 ```javascript
 let http = $.net.http;
@@ -28,18 +28,14 @@ let dest = http.readDestination("Demo", "service");
 response_prev.println("Host: " +dest.host+ " Path Prefix: " +dest.pathPrefix);
 ```
 
-* Issues
+#### Unit Tests
 
-> https://github.com/SAP/xsk/issues/20
+> https://github.com/codbex/codbex-kronos/tree/main/modules/engines/engine-xsjs/src/test/resources/META-INF/dirigible/test/kronos/http
 
-* Unit Tests
+#### Integration Tests ❌
 
-> https://github.com/SAP/xsk/tree/main/modules/engines/engine-xsjs/src/test/resources/test/xsk/http/http.xsjs
-
-* Integration Tests ❌
-
-### Wiki icons legend
+#### Wiki icons legend
 
 ✅ - Feature implemented and working as supposed. <br />
-:warning: - Feature partially implemented and needs to be finished. <br />
+⚠️ - Feature partially implemented and needs to be finished. <br />
 ❌ - Feature not implemented yet.
