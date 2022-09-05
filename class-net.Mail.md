@@ -4,15 +4,15 @@ Class for constructing and sending multipart emails.
 
 ### Reference
 
-* SAP Help
+#### SAP Help
 
 > https://help.sap.com/doc/3de842783af24336b6305a3c0223a369/2.0.03/en-US/$.net.Mail.html
 
-* Module
+#### Module
 
-> https://github.com/SAP/xsk/tree/main/modules/api/api-xsjs/src/main/resources/xsk/net
+> https://github.com/codbex/codbex-kronos/tree/main/modules/api/api-xsjs/src/main/resources/META-INF/dirigible/kronos/net
 
-* Sample usage:
+#### Sample Usage
 
 ```javascript
 let net = $.net;
@@ -47,13 +47,13 @@ let returnValue = mail.send(mailConfig);
 $.response.setBody(JSON.stringify(returnValue));
 ```
 
+#### Coverage
+
 * new Mail(MailObject)
 
 | Name	| Type | Argument | Description |
 |-------|------|----------|-------------|
 | MailObject | object | optional | JS object containing different part of the email in JSON format. Supported properties are {'sender', 'to', 'cc', 'bcc', 'subject', 'subjectEncoding', 'parts'}. |
-
-* Coverage
 
 | Classes      | Description                                            | Status |
 |--------------|--------------------------------------------------------|:--------:|
@@ -73,19 +73,14 @@ $.response.setBody(JSON.stringify(returnValue));
 |------------|-------------|-----------------------------------------------------------------|:--------:|
 | send() | object | Returns and object that contains two properties: 'messageId' and 'finalReply'. The property 'messageId' contains the generated messageId and the property 'finalReply' contains the last reply from the mail server. It throws an error if anything is missing or there is a problem during sending/setting properties. | ✅ |
 
+#### Unit Tests ⚠️ 
 
-* Issues
+> https://github.com/codbex/codbex-kronos/tree/main/modules/engines/engine-xsjs/src/test/resources/META-INF/dirigible/test/kronos/net
 
-> https://github.com/SAP/xsk/issues/19
+#### Integration Tests ❌
 
-* Unit Tests
-
-> https://github.com/SAP/xsk/tree/main/modules/engines/engine-xsjs/src/test/resources/test/xsk/net/net.xsjs
-
-* Integration Tests ❌
-
-### Wiki icons legend
+#### Wiki icons legend
 
 ✅ - Feature implemented and working as supposed. <br />
-:warning: - Feature partially implemented and needs to be finished. <br />
+⚠️ - Feature partially implemented and needs to be finished. <br />
 ❌ - Feature not implemented yet.
