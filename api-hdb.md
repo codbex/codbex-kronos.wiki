@@ -1,18 +1,20 @@
 ## $.hdb API
 
-This namespace provides means for seamless HANA database access. It is intended to be a replacement for the older $.db namespace. The fundamental goal of the new interface is to ensure simplicity, convenience, completeness, and performance.
+This namespace provides means for seamless HANA database access. 
 
 ### Reference
 
-* SAP Help
+The api is intended to be a replacement for the older $.db namespace. The fundamental goal of the new interface is to ensure simplicity, convenience, completeness, and performance.
+
+#### SAP Help
 
 > https://help.sap.com/doc/3de842783af24336b6305a3c0223a369/2.0.03/en-US/$.hdb.html
 
-* Module
+#### Module
 
-> https://github.com/SAP/xsk/blob/main/modules/api/api-xsjs/src/main/resources/META-INF/dirigible/xsk/hdb
+> https://github.com/codbex/codbex-kronos/tree/main/modules/api/api-xsjs/src/main/resources/META-INF/dirigible/kronos/hdb
 
-* Sample usage:
+#### Sample Usage
 ```javascript
 var db = $.hdb;
 var response = require('http/v4/response');
@@ -53,23 +55,22 @@ response.flush();
 response.close();
 ```
 
-> 
+#### Coverage
 
-### Coverage
-
-### $.hdb
+- $.hdb
 
 | Method      | Description                                            | Status |
 |--------------|--------------------------------------------------------|:--------:|
 | getConnection()         | Returns a connection to the database        |   ✅ |
 
-### Members
-| Members| Description                                            | Type |
-|--------------|--------------------------------------------------------|:--------:|
-| isolation | Constants that represent the isolation levels for a transaction|      |
-|types | Set of constants of the database column types. The JavaScript Type column below describes the implicit Database to JavaScript type convertions performed by the $.hdb API|     |
+- Members
 
-#### Isolation Properties
+| Members| Description                                            |
+|--------------|--------------------------------------------------------|
+| isolation | Constants that represent the isolation levels for a transaction|
+|types | Set of constants of the database column types. The JavaScript Type column below describes the implicit Database to JavaScript type convertions performed by the $.hdb API|
+
+- Isolation Properties
 
 | Name| Type                                            | Default |
 |--------------|--------------------------------------------------------|:--------:|
@@ -77,7 +78,7 @@ response.close();
 |REPEATABLE_READ	| number|4     |
 | SERIALIZABLE | number|8    |
 
-#### Types
+- Types
 <table class="props">
 <thead>
 <tr>
@@ -247,8 +248,7 @@ response.close();
 </tbody>
 </table>
 
-
-#### $.hdb.Connection
+- $.hdb.Connection
 
 | Method| Description                                            | Status |
 |--------------|--------------------------------------------------------|:--------:|
@@ -260,8 +260,7 @@ response.close();
 | rollback()| Rolls back the changes.                        |     :warning:  |
 | setAutoCommit(enable)| Changes the auto-commit flag of the connection                        |     :warning:   |
 
-#### $.hdb.ResultSet()
-
+- $.hdb.ResultSet()
 
 | Members| Description                                            | Type |
 |--------------|--------------------------------------------------------|:--------:|
@@ -272,24 +271,37 @@ response.close();
 |--------------|--------------------------------------------------------|:--------:|
 | getIterator() | Returns an iterator over this result set.|   ResultSetIterator|
 
-#### $.hdb.ResultSetIterator
+- $.hdb.ResultSetIterator
 
 | Method| Description                                            | Type |
 |--------------|--------------------------------------------------------|:--------:|
 | next() | Checks if the underlying $.hdb.ResultSet has more rows and sets the value of the iterator to the next row if it exists.|   Boolean|
 | value() | Returns the current row that the iterator's value is set to. Should always be called after a call to next();|  `Row of a $.hdb.ResultSet.`|
 
-#### $.hdb.ResultSetMetaData
+- $.hdb.ResultSetMetaData
+
  Represents the metadata of a result set.
 
 | Members| Description                                            | Type |
 |--------------|--------------------------------------------------------|:--------:|
 | column | Returns an array of $.hdb.ColumnMetadata objects, each of which represents the metadata for a particular column.|    Array  |
 
- ### $.hdb. ColumnMetadata
+- $.hdb.ColumnMetadata
+
 Represents the metadata of a single column from a result set.
 
-* Sample usage:
+| Members| Description                                            | Type |
+|--------------|--------------------------------------------------------|:--------:|
+| catalogName | Returns the column's catalog name.|    String  |
+| displaySize | Returns the column's display size.|    Number  |
+| isNullable | Returns true if the column is nullable and false otherwise.|    Number  |
+| label | Returns the column's label.|    String  |
+| precision | Returns the column's name.|    String  |
+| scale | Returns the column's scale.|    String  |
+| tableName | Returns the name of the table to which the column belongs.|    String  |
+| type | Returns the column's type.|    String  |
+| typeName | Returns the column's type name.|    `$.hdb.types`  |
+
 ```javascript
 var conn = $.hdb.getConnection();
 conn.executeUpdate('CREATE SCHEMA EXAMPLE');
@@ -320,21 +332,14 @@ $.response.contentType = "text/plain";
 $.response.setBody(body);
 ```
 
-| Members| Description                                            | Type |
-|--------------|--------------------------------------------------------|:--------:|
-| catalogName | Returns the column's catalog name.|    String  |
-| displaySize | Returns the column's display size.|    Number  |
-| isNullable | Returns true if the column is nullable and false otherwise.|    Number  |
-| label | Returns the column's label.|    String  |
-| precision | Returns the column's name.|    String  |
-| scale | Returns the column's scale.|    String  |
-| tableName | Returns the name of the table to which the column belongs.|    String  |
-| type | Returns the column's type.|    String  |
-| typeName | Returns the column's type name.|    `$.hdb.types`  |
+#### Unit Tests ⚠️ 
 
+> https://github.com/codbex/codbex-kronos/tree/main/modules/engines/engine-xsjs/src/test/resources/META-INF/dirigible/test/kronos/hdb
 
+#### Integration Tests ❌
 
+### Wiki icons legend
 
 ✅ - Feature implemented and working as supposed. <br />
-:warning: - Feature partially implemented and needs to be finished. <br />
+⚠️ - Feature partially implemented and needs to be finished. <br />
 ❌ - Feature not implemented yet.
