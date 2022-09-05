@@ -4,15 +4,15 @@ Represents the http namespace with its fields.
 
 ### Reference
 
-* SAP Help
+#### SAP Help
 
 > https://help.sap.com/doc/3de842783af24336b6305a3c0223a369/2.0.03/en-US/$.net.http.html
 
-* Module
+#### Module
 
-> https://github.com/SAP/xsk/tree/main/modules/api/api-xsjs/src/main/resources/META-INF/dirigible/xsk/http
+> https://github.com/codbex/codbex-kronos/tree/main/modules/api/api-xsjs/src/main/resources/META-INF/dirigible/kronos/http
 
-* Sample usage:
+#### Sample Usage
 
 ```javascript
 let http = $.net.http;
@@ -60,7 +60,7 @@ client.close();        // prevent socket leak - see xsengine.ini: [communication
 $.response.setBody("status: " + response.status + " cookies: " + JSON.stringify(cookies) + " headers: " + JSON.stringify(headers) + " body: " + body.asString());
 ```
 
-* Coverage
+#### Coverage
 
 | Classes      | Description                                            | Status |
 |--------------|--------------------------------------------------------|:--------:|
@@ -131,19 +131,14 @@ $.response.setBody("status: " + response.status + " cookies: " + JSON.stringify(
 | GATEWAY_TIMEOUT | number | 504 |    ✅    |
 | HTTP_VERSION_NOT_SUPPORTED | number | 505 |    ✅    |
 
+#### Unit Tests ⚠️ 
 
-* Issues
+> https://github.com/codbex/codbex-kronos/tree/main/modules/engines/engine-xsjs/src/test/resources/META-INF/dirigible/test/kronos/http
 
-> https://github.com/SAP/xsk/issues/20
+#### Integration Tests ❌
 
-* Unit Tests
-
-> https://github.com/SAP/xsk/tree/main/modules/engines/engine-xsjs/src/test/resources/test/xsk/http/http.xsjs
-
-* Integration Tests ❌
-
-### Wiki icons legend
+#### Wiki icons legend
 
 ✅ - Feature implemented and working as supposed. <br />
-:warning: - Feature partially implemented and needs to be finished. <br />
+⚠️  - Feature partially implemented and needs to be finished. <br />
 ❌ - Feature not implemented yet.
