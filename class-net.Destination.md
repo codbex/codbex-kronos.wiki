@@ -4,15 +4,15 @@ Returns the network destination with the given name. A network destination conta
 
 ### Reference
 
-* SAP Help
+#### SAP Help
 
 > https://help.sap.com/doc/3de842783af24336b6305a3c0223a369/2.0.03/en-US/$.net.Destination.html
 
-* Module
+#### Module
 
-> https://github.com/SAP/xsk/tree/main/modules/api/api-xsjs/src/main/resources/xsk/net
+> https://github.com/codbex/codbex-kronos/tree/main/modules/api/api-xsjs/src/main/resources/META-INF/dirigible/kronos/net
 
-* Sample usage:
+#### Sample Usage
 
 ```javascript
 let net = $.net;
@@ -28,34 +28,30 @@ let dest = new net.Destination("Demo", "service");
 response_prev.println("Host: " +dest.host+ " Port: " +dest.port);
 ```
 
-* new Destination(package, objectName) - Throws an error if no valid network destination is found with the given name
+#### Coverage
+
+* new Destination(package, objectName)
+
+Throws an error if no valid network destination is found with the given name
 
 | Parameters    | Type | Description                                                     | Status |
 |------------|-------------|-----------------------------------------------------------------|:--------:|
 | package | String | The package where the destination is located. | ✅ |
 | objectName | String | The name of the destination file. | ✅ |
 
-* Coverage
-
-
 | Members    | Type | Description                                                     | Status |
 |------------|-------------|-----------------------------------------------------------------|:--------:|
 | host | String | Property used to retrieve the host defined in a network destination. | ✅ |
 | port | String | Property used to retrieve the port defined in a network destination. | ✅ |
 
+#### Unit Tests ⚠️ 
 
-* Issues
+> https://github.com/codbex/codbex-kronos/tree/main/modules/engines/engine-xsjs/src/test/resources/META-INF/dirigible/test/kronos/net
 
-> https://github.com/SAP/xsk/issues/19
-
-* Unit Tests
-
-> https://github.com/SAP/xsk/tree/main/modules/engines/engine-xsjs/src/test/resources/test/xsk/net/net.xsjs
-
-* Integration Tests ❌
+#### Integration Tests ❌
 
 ### Wiki icons legend
 
 ✅ - Feature implemented and working as supposed. <br />
-:warning: - Feature partially implemented and needs to be finished. <br />
+⚠️ - Feature partially implemented and needs to be finished. <br />
 ❌ - Feature not implemented yet.
