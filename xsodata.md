@@ -17,7 +17,7 @@ The information on how to develop and transform a design-time xsodata object for
 > https://www.xsk.io/artifacts/xsodata/
 
 #### Parser Supported Syntax 
-| Supportable 	| XSOData Syntax 	| (XSKXsodataParser) 	| XTransformer 	| MTransfrmer 	| HTransformer 	| Comments 	|
+| Supportable 	| XSOData Syntax 	| (XSODataParser) 	| XTransformer 	| MTransfrmer 	| HTransformer 	| Comments 	|
 |-	|-	|-	|-	|-	|-	|-	|
 | HANA v1/v2 	| odata service definition 	| SUPPORTED 	| SUPPORTED 	| NOT RELEVANT 	| NOT RELEVANT 	| [documentation](https://help.sap.com/viewer/4505d0bdaf4948449b7f7379d24d0f0d/1.0.12/en-US/51d401d204a54909abebcca6d0a8e058.html) 	|
 | HANA v1/v2 	| odata namespace definition 	| SUPPORTED 	| SUPPORTED 	| SUPPORTED 	| NOT RELEVANT 	| [documentation](https://help.sap.com/viewer/4505d0bdaf4948449b7f7379d24d0f0d/1.0.12/en-US/f9f5f227e9f54cea9d9548c97860b7c0.html) 	|
@@ -36,7 +36,7 @@ The information on how to develop and transform a design-time xsodata object for
 | HANA v1/v2 	| validation scrips with XS JavaScript 	| SUPPORTED 	| No odata  representation exist 	| NOT RELEVANT 	| SUPPORTED 	| [documentation](https://help.sap.com/viewer/4505d0bdaf4948449b7f7379d24d0f0d/1.0.12/en-US/74dcb4480e80455eb0cfaacc4c739068.html) 	|
 | HANA v1/v2 	| validation exit with SQL script 	| SUPPORTED 	| No odata  representation exist 	| NOT RELEVANT 	| SUPPORTED 	| [documentation](https://help.sap.com/viewer/4505d0bdaf4948449b7f7379d24d0f0d/1.0.12/en-US/3621f082a10241759f0ec01f56319ae3.html) 	|
 
-#### XSKOData2ODataHTransformer
+#### KronosOData2ODataHTransformer
 
 Uses the OData2ODataHTransformer.transform() method.
 The xsodata modification artifacts are converted to odata artifacts. See the table for the supportable operations.
@@ -76,14 +76,14 @@ Example of .xsodata will generate the following OData2ODataHTransformer
 | delete        | fordid      | N/A                        |
 ```
 
-#### XSKOData2ODataMTransformer
+#### KronosOData2ODataMTransformer
 
 Dirigible OData supports the following multiplicity values:
  ```ZERO_TO_ONE("0..1"), MANY("*"), ONE("1");```
 
 XSODATA  Multiplicity '1..*' is converted to '*', because '1..*' is not supported from odata.
 
-XSKOData2ODataMTransformer relies on foreign key definitions on the database side.
+KronosOData2ODataMTransformer relies on foreign key definitions on the database side.
 If there are no foreign key constraint between tables in the database, then all navigations must be defined inside the .odata file, otherwise no navigations will be exposed though the odata service.
 
 Inside xsodata file we can specify which properties can be exposed using the 'with' and 'without' section:
@@ -176,7 +176,7 @@ For all the list of annotations check the official documentation [SAP OData Anno
 
 Supportable [OData Service-Definition Features](https://help.sap.com/viewer/4505d0bdaf4948449b7f7379d24d0f0d/2.0.03/en-US/fda42888439142dc9984d3560bc68206.html)
      
-| FEATURES              | SUPPORTED IN XSK | REMARKS |
+| FEATURES              | SUPPORTED IN KRONOS | REMARKS |
 | ---------------------  | ---------------- |-----|
 | Aggregation            |   :x:     |
 | Association              |  :heavy_check_mark:     |DONE|
