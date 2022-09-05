@@ -1,4 +1,3 @@
-# Multiple Schema Concept
 ## When migrating project to XSK
 
 When working with schemas there are 2 options:
