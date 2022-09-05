@@ -1,18 +1,20 @@
 ## $.jobs API
 
-Represents an XS scheduled job
+Represents an XS scheduled job.
 
 ### Reference
 
-* SAP Help
+Scheduled jobs define recurring tasks that run in the background. The JavaScript API $.jobs allows developers to add and remove schedules from such jobs.
+
+#### SAP Help
 
 > https://help.sap.com/doc/3de842783af24336b6305a3c0223a369/2.0.03/en-US/$.jobs.Job.html
 
-* Module
+#### Module
 
->  https://github.com/SAP/xsk/tree/main/modules/api/api-xsjs/src/main/resources/xsk/jobs
+>  https://github.com/codbex/codbex-kronos/tree/main/modules/api/api-xsjs/src/main/resources/META-INF/dirigible/kronos/jobs
 
-* Sample usage:
+#### Sample Usage
 
 Create a `definition.xsjob` file:
 
@@ -59,7 +61,7 @@ var job = new $.jobs.Job({ uri: "xsjob_demo/definition.xsjob" });
 job.configure({ status: true, start_time: new Date(), end_time: new Date(Date.now() + 60000) });
 ```
 
-* Coverage
+#### Coverage
 
 | Methods    | Description                                                     | Status |
 |------------|-----------------------------------------------------------------|:--------:|
@@ -68,15 +70,11 @@ job.configure({ status: true, start_time: new Date(), end_time: new Date(Date.no
 | deactivate() | Deactivates an XS Job that has already been configured.          |    ✅   |
 | getConfiguration() | Retrieve current configuration of an XS Job as object.           |    ✅   |
 
-* Issues
+#### Unit Tests ❌ 
 
-> https://github.com/SAP/xsk/issues/388
+#### Integration Tests ❌
 
-* Unit Tests ❌ 
-
-* Integration Tests ❌
-
-### Wiki icons legend
+#### Wiki icons legend
 
 ✅ - Feature implemented and working as supposed. <br />
 :warning: - Feature partially implemented and needs to be finished. <br />
