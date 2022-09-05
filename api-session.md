@@ -4,15 +4,17 @@ Represents the Session with its fields and methods.
 
 ### Reference
 
-* SAP Help
+Could be used to request and check information about the currently open kronos sessions.
+
+#### SAP Help
 
 > https://help.sap.com/doc/3de842783af24336b6305a3c0223a369/2.0.03/en-US/$.Session.html
 
-* Module
+#### Module
 
-> https://github.com/SAP/xsk/tree/main/modules/api/api-xsjs/src/main/resources/META-INF/dirigible/xsk/session
+> https://github.com/codbex/codbex-kronos/tree/main/modules/api/api-xsjs/src/main/resources/META-INF/dirigible/kronos/session
 
-* Sample usage:
+#### Sample Usage
 
 ```javascript
 var session = $.session;
@@ -52,7 +54,7 @@ if (username === "dirigible" && session.hasAppPrivilege("Administrator")) {
 response.println("Invocation count: " +session.getInvocationCount());
 ```
 
-* Coverage
+#### Coverage
 
 | Members      | Description                                            | Status |
 |--------------|--------------------------------------------------------|:--------:|
@@ -72,17 +74,13 @@ response.println("Invocation count: " +session.getInvocationCount());
 | hasAppPrivilege(privilegeName) | Checks whether the logged-on user has a specified application privilege. |    ✅    |
 | hasSystemPrivilege(privilegeName) | Checks whether the logged-on user has a specified system privilege. |    ✅    |
 
-* Issues
+#### Unit Tests
 
-> https://github.com/SAP/xsk/issues/11
+> https://github.com/codbex/codbex-kronos/tree/main/modules/engines/engine-xsjs/src/test/resources/META-INF/dirigible/test/kronos/session
 
-* Unit Tests
+#### Integration Tests ❌
 
-> https://github.com/SAP/xsk/tree/main/modules/engines/engine-xsjs/src/test/resources/test/xsk/session/session.xsjs
-
-* Integration Tests ❌
-
-### Wiki icons legend
+#### Wiki icons legend
 
 ✅ - Feature implemented and working as supposed. <br />
 :warning: - Feature partially implemented and needs to be finished. <br />
