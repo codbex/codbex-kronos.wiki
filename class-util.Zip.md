@@ -1,17 +1,18 @@
 ## $.util.Zip Class
 
 Class for manipulation of zip archives. It provides functionality for compressing, uncompressing, removal of entries and zip encryption.
+
 ### Reference
 
-* SAP Help
+#### SAP Help
 
 > https://help.sap.com/doc/3de842783af24336b6305a3c0223a369/2.0.03/en-US/$.util.Zip.html
 
-* Module
+#### Module
 
-> https://github.com/SAP/xsk/tree/main/modules/api/api-xsjs/src/main/resources/META-INF/dirigible/xsk/util
+> https://github.com/codbex/codbex-kronos/tree/main/modules/api/api-xsjs/src/main/resources/META-INF/dirigible/kronos/util
 
-* Sample usage:
+#### Sample Usage
 
 Create a new zip object.
 
@@ -19,7 +20,7 @@ Create a new zip object.
 // Create a new zip object
 var zip = new $.util.Zip();
 // Set content to the zip object
-zip['xsk.txt'] = 'This is XSK';
+zip['kronos.txt'] = 'This is Kronos';
 
 // Download the zip file
 $.response.status = $.net.http.OK;
@@ -39,8 +40,8 @@ var zip = new $.util.Zip({
 
 for (var entry in zip) {
     // Loop through zip entries and modify if needed
-    if (entry === 'xsk.txt') {
-        zip[entry] = 'XSK is great'
+    if (entry === 'kronos.txt') {
+        zip[entry] = 'Kronos is great'
     }
 }
 
@@ -51,21 +52,21 @@ $.response.headers.set('Content-Disposition', 'attachment; filename = test.zip')
 $.response.setBody(zip.asArrayBuffer());
 ```
 
-* Constructors
+#### Constructors
 
 ```javascript
 new $.util.Zip(config)
 ```
 
-* Parameters
+#### Parameters
 
-Zip object
+- Zip object
 
 Name              | Description                                             | Type
 ----------------- | ------------------------------------------------------- | -----------------
 **config** | Object containing new zip configuration parameters. | _`object`_
 
-config object
+- config object
 
 Name              | Description                                             | Type
 ----------------- | ------------------------------------------------------- | -----------------
@@ -73,13 +74,14 @@ Name              | Description                                             | Ty
 **index** | If the first argument is of type ResultSet, the number specifies the index of a Blob column and is mandatory. | _`number`_
 **settings** | Used to specify zip options. | _`object`_
 
-settings object
+- settings object
 
 Name              | Description                                             | Type
 ----------------- | ------------------------------------------------------- | -----------------
 **password** | The password is mandatory when creating a zip object from an existing encrypted archive. | _`string`_
 **maxUncompressedSizeInBytes** | A global restriction applies to the amount of data that can be uncompressed | _`number`_
-* Coverage
+
+#### Coverage
 
 | Members      | Type | Description                                            | Status |
 |--------------|------|--------------------------------------------------------|:--------:|
@@ -90,19 +92,14 @@ Name              | Description                                             | Ty
 |------------|-------------|-----------------------------------------------------------------|:--------:|
 | asArrayBuffer() | byte array | Returns the zip object as byte array. | ✅ |
 
+#### Unit Tests ⚠️ 
 
-* Issues
+> https://github.com/codbex/codbex-kronos/tree/main/modules/engines/engine-xsjs/src/test/resources/META-INF/dirigible/test/kronos/util
 
-> https://github.com/SAP/xsk/issues/684
+#### Integration Tests ❌
 
-* Unit Tests
-
-> https://github.com/SAP/xsk/tree/main/modules/engines/engine-xsjs/src/test/resources/test/xsk/util/util.xsjs
-
-* Integration Tests ❌
-
-### Wiki icons legend
+#### Wiki icons legend
 
 ✅ - Feature implemented and working as supposed. <br />
-:warning: - Feature partially implemented and needs to be finished. <br />
+⚠️ - Feature partially implemented and needs to be finished. <br />
 ❌ - Feature not implemented yet.
