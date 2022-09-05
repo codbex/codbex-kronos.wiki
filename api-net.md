@@ -4,15 +4,15 @@ Represents the network namespace with its fields.
 
 ### Reference
 
-* SAP Help
+#### SAP Help
 
 > https://help.sap.com/doc/3de842783af24336b6305a3c0223a369/2.0.03/en-US/$.net.html
 
-* Module
+#### Module
 
-> https://github.com/SAP/xsk/tree/main/modules/api/api-xsjs/src/main/resources/META-INF/dirigible/xsk/net
+> https://github.com/codbex/codbex-kronos/tree/main/modules/api/api-xsjs/src/main/resources/META-INF/dirigible/kronos/net
 
-* Sample usage:
+#### Sample usage:
 
 ```javascript
 let net = $.net;
@@ -53,7 +53,7 @@ let returnValue = mail.send(mailConfig);
 $.response.setBody(JSON.stringify(returnValue));
 ```
 
-* Coverage
+#### Coverage
 
 | Classes      | Description                                            | Status |
 |--------------|--------------------------------------------------------|:--------:|
@@ -64,8 +64,6 @@ $.response.setBody(JSON.stringify(returnValue));
 | Members    | Description                                                     | Status |
 |------------|-----------------------------------------------------------------|:--------:|
 | http| Provides access to the http API. |    ✅   |
-
-* Namespaces -> htttp
 
 * HTTP constants for methods
 
@@ -126,18 +124,14 @@ $.response.setBody(JSON.stringify(returnValue));
 | GATEWAY_TIMEOUT | number | 504 |    ✅    |
 | HTTP_VERSION_NOT_SUPPORTED | number | 505 |    ✅    |
 
-* Issues
+#### Unit Tests ⚠️ 
 
-> https://github.com/SAP/xsk/issues/19
+> https://github.com/codbex/codbex-kronos/tree/main/modules/engines/engine-xsjs/src/test/resources/META-INF/dirigible/test/kronos/net
 
-* Unit Tests
+#### Integration Tests ❌
 
-> https://github.com/SAP/xsk/tree/main/modules/engines/engine-xsjs/src/test/resources/test/xsk/net/net.xsjs
-
-* Integration Tests ❌
-
-### Wiki icons legend
+#### Wiki icons legend
 
 ✅ - Feature implemented and working as supposed. <br />
-:warning: - Feature partially implemented and needs to be finished. <br />
+⚠️ - Feature partially implemented and needs to be finished. <br />
 ❌ - Feature not implemented yet.
