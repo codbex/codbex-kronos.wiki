@@ -4,15 +4,17 @@ Represents the trace namespace with its methods.
 
 ### Reference
 
-* SAP Help
+Provides tracing functions that enable your application to write predefined messages in the form of application-specific trace output.
+
+#### SAP Help
 
 > https://help.sap.com/doc/3de842783af24336b6305a3c0223a369/2.0.03/en-US/$.trace.html
 
-* Module
+#### Module
 
-> https://github.com/SAP/xsk/tree/main/modules/api/api-xsjs/src/main/resources/META-INF/dirigible/xsk/trace
+> https://github.com/codbex/codbex-kronos/tree/main/modules/api/api-xsjs/src/main/resources/META-INF/dirigible/kronos/trace
 
-* Sample usage:
+#### Sample Usage
 
 ```javascript
 let trace = $.trace;
@@ -33,17 +35,17 @@ trace.info("Info message!");
 trace.warning("Warning message!");
 ```
 
-* Environment variables
+#### Environment Variables
 
 | Name    | Description                                                     | Default value |
 |------------|-----------------------------------------------------------------|:--------:|
-| XSK_LOG_DEBUG_ENABLED | Enables debug level logging. |   true   |
-| XSK_LOG_ERROR_ENABLED | Enables error level logging. |    true    |
-| XSK_LOG_FATAL_ENABLED | Enables fatal level logging. |    true    |
-| XSK_LOG_INFO_ENABLED | Enables log level logging. |    true    |
-| XSK_LOG_WARNING_ENABLED | Enables warning level logging. |    true    |
+| KRONOS_LOG_DEBUG_ENABLED | Enables debug level logging. |   true   |
+| KRONOS_LOG_ERROR_ENABLED | Enables error level logging. |    true    |
+| KRONOS_LOG_FATAL_ENABLED | Enables fatal level logging. |    true    |
+| KRONOS_LOG_INFO_ENABLED | Enables log level logging. |    true    |
+| KRONOS_LOG_WARNING_ENABLED | Enables warning level logging. |    true    |
 
-* Coverage
+#### Coverage
 
 | Methods    | Description                                                     | Status |
 |------------|-----------------------------------------------------------------|:--------:|
@@ -58,18 +60,14 @@ trace.warning("Warning message!");
 | isInfoEnabled() | Returns true or false to show whether or not the tracer writes an entry in the application trace file for the trace-level info. |    ✅    |
 | isWarningEnabled() | Returns true or false to show whether or not the tracer writes an entry in the application trace file for the trace-level warning. |    ✅    |
 
-* Issues
+#### Unit Tests ⚠️ 
 
-> https://github.com/SAP/xsk/issues/17
+> https://github.com/codbex/codbex-kronos/tree/main/modules/engines/engine-xsjs/src/test/resources/META-INF/dirigible/test/kronos/trace
 
-* Unit Tests
+#### Integration Tests ❌
 
-> https://github.com/SAP/xsk/tree/main/modules/engines/engine-xsjs/src/test/resources/test/xsk/trace/trace.xsjs
-
-* Integration Tests ❌
-
-### Wiki icons legend
+#### Wiki icons legend
 
 ✅ - Feature implemented and working as supposed. <br />
-:warning: - Feature partially implemented and needs to be finished. <br />
+⚠️ - Feature partially implemented and needs to be finished. <br />
 ❌ - Feature not implemented yet.
