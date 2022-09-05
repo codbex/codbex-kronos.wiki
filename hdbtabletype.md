@@ -19,7 +19,7 @@ TYPE "com.sap.hana.example::TT_PUBLISHERS" AS TABLE (
 ```
 
 #### Sample
-> https://github.com/codbex/codbex-kronos/tree/main/samples/hdb-tablefunction-simple
+> https://github.com/codbex/codbex-kronos/tree/main/samples/hdb-tabletype-simple
 
 #### Modules
 
