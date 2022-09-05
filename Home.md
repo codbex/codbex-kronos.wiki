@@ -1,6 +1,6 @@
 ## Welcome
 
-This is the Wiki space of the project "Kronos"
+This is the Wiki space of the project **Kronos**
 
 ### Mission
 
