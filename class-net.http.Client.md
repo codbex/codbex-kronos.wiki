@@ -8,15 +8,15 @@ This HttpClient is equipped with a cookie database. If a previous response sent 
 
 ### Reference
 
-* SAP Help
+#### SAP Help
 
 > https://help.sap.com/doc/3de842783af24336b6305a3c0223a369/2.0.03/en-US/$.net.http.Client.html
 
-* Module
+#### Module
 
-> https://github.com/SAP/xsk/tree/main/modules/api/api-xsjs/src/main/resources/xsk/http
+> https://github.com/codbex/codbex-kronos/tree/main/modules/api/api-xsjs/src/main/resources/META-INF/dirigible/kronos/http
 
-* Sample usage:
+#### Sample Usage
 
 ```javascript
 let http = $.net.http;
@@ -53,7 +53,7 @@ for(let i = 0; i< response.headers.length; i++) {
 $.response.setBody("status: " + response.status + " cookies: " + JSON.stringify(cookies) + " headers: " + JSON.stringify(headers) + " body: " + response.body.asString());
 ```
 
-* Coverage
+#### Coverage
 
 | Methods      | Return Type | Description                                            | Status |
 |--------------|------|--------------------------------------------------------|:------:|
@@ -65,19 +65,14 @@ $.response.setBody("status: " + response.status + " cookies: " + JSON.stringify(
 | setTimeout(timeout) | void | Sets the timeout for communication with the server. Throws an error if the parameter is not a numeric value. | ✅ |
 | setTrustStore(trustStore)| void | Sets the default trust store the will be used when issuing https:// requests via request(request, URI, ...)-syntax. | ❌ |
 
+#### Unit Tests ⚠️ 
 
-* Issues
+> https://github.com/codbex/codbex-kronos/tree/main/modules/engines/engine-xsjs/src/test/resources/META-INF/dirigible/test/kronos/http
 
-> https://github.com/SAP/xsk/issues/20
-
-* Unit Tests
-
-> https://github.com/SAP/xsk/tree/main/modules/engines/engine-xsjs/src/test/resources/test/xsk/http/http.xsjs
-
-* Integration Tests ❌
+#### Integration Tests ❌
 
 ### Wiki icons legend
 
 ✅ - Feature implemented and working as supposed. <br />
-:warning: - Feature partially implemented and needs to be finished. <br />
+⚠️ - Feature partially implemented and needs to be finished. <br />
 ❌ - Feature not implemented yet.
