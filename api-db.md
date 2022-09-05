@@ -66,13 +66,6 @@ try  {
 
 }
 ```
-#### Unit Tests ✅
-
-> 
-
-#### Integration Tests ❌
-
-> 
 
 #### Coverage
 
@@ -234,6 +227,14 @@ try  {
 | getPrecision(columnIndex) | Returns the precision of the specified column                              |    ✅   |
 | getScale(columnIndex) | Returns the scale of the specified column                              |    ✅  |
 | getTableName(columnIndex) | Returns the table name for the specified column                              |    ✅  |
+
+#### Unit Tests ✅
+
+> https://github.com/codbex/codbex-kronos/tree/main/modules/engines/engine-xsjs/src/test/resources/META-INF/dirigible/test/kronos/db
+
+#### Integration Tests ❌
+
+>
 
 #### Wiki icons legend
 
