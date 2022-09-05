@@ -5,15 +5,15 @@ Request class to be used with HTTP client.
 
 ### Reference
 
-* SAP Help
+### SAP Help
 
 > https://help.sap.com/doc/3de842783af24336b6305a3c0223a369/2.0.03/en-US/$.net.http.Request.html
 
-* Module
+#### Module
 
-> https://github.com/SAP/xsk/tree/main/modules/api/api-xsjs/src/main/resources/xsk/http
+> https://github.com/codbex/codbex-kronos/tree/main/modules/api/api-xsjs/src/main/resources/META-INF/dirigible/kronos/http
 
-* Sample usage:
+#### Sample Usage
 
 ```javascript
 let http = $.net.http;
@@ -30,7 +30,7 @@ let request = new http.Request(http.GET, "/"); // new Request(METHOD, PATH)
 client.request(request, dest);
 ```
 
-* Coverage
+#### Coverage
 
 | Members      | Type | Description                                            | Status |
 |--------------|------|--------------------------------------------------------|:------:|
@@ -49,19 +49,14 @@ client.request(request, dest);
 |--------------|------|--------------------------------------------------------|:------:|
 | setBody(body, index(optional)) | void | Sets the body of the entity; the method supports all elemental JavaScript types and ArrayBuffers as a body and numbers as an index. Throws an error if the parameters are invalid. | ✅ |
 
+#### Unit Tests ⚠️ 
 
-* Issues
+> https://github.com/codbex/codbex-kronos/tree/main/modules/engines/engine-xsjs/src/test/resources/META-INF/dirigible/test/kronos/http
 
-> https://github.com/SAP/xsk/issues/20
+#### Integration Tests ❌
 
-* Unit Tests
-
-> https://github.com/SAP/xsk/tree/main/modules/engines/engine-xsjs/src/test/resources/test/xsk/http/http.xsjs
-
-* Integration Tests ❌
-
-### Wiki icons legend
+#### Wiki icons legend
 
 ✅ - Feature implemented and working as supposed. <br />
-:warning: - Feature partially implemented and needs to be finished. <br />
+⚠️  - Feature partially implemented and needs to be finished. <br />
 ❌ - Feature not implemented yet.
