@@ -41,13 +41,13 @@ A sample with a `hdbview` artefact.
 
 #### HDI Container Related:
 
-##### [hdi-simple](/SAP/xsk/tree/main/samples/hdi-simple) 
+##### [hdi-simple](https://github.com/codbex/codbex-kronos/tree/main/samples/hdi-simple) 
 A group of artefacts - `hdbtable` (new format) and `hdbcalculationview` deployed as a HDI container.
 
-##### [hdi-ext](/SAP/xsk/tree/main/samples/hdi-ext) 
+##### [hdi-ext](https://github.com/codbex/codbex-kronos/tree/main/samples/hdi-ext) 
 Hybrid scenario where the `hdbtable` and its data - `hdbti` and `csv`, are deployed on the target schema (e.g. DBADMIN) and the `hdbcalculationview` is deployed as a HDI container. There is a need of a `hdbsynonym` artefact within the HDI container as well to make the table visible to the hdbcalculationview.
 
-##### [hdi-cube](/SAP/xsk/tree/main/samples/hdi-cube) 
+##### [hdi-cube](https://github.com/codbex/codbex-kronos/tree/main/samples/hdi-cube) 
 Similar as the above sample, but the `hdbcalculationview` is of type *CUBE*, so that it can be visible and used in SAP Analytics Cloud.
 
 ---
