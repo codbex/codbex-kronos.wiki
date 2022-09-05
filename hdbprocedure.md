@@ -39,7 +39,6 @@ END
 > https://github.com/codbex/codbex-kronos/tree/main/modules/engines/engine-hdb/src/main/java/com/codbex/kronos/hdb/ds/processors/procedure
 
 #### Unit Tests
-> https://github.com/codbex/codbex-kronos/tree/main/modules/parsers/parser-hdbprocedure/src/test
 > https://github.com/codbex/codbex-kronos/tree/main/modules/engines/engine-hdb/src/test/java/com/codbex/kronos/hdb/ds/parser/hdbprocedure
 > https://github.com/codbex/codbex-kronos/tree/main/modules/engines/engine-hdb/src/test/java/com/codbex/kronos/hdb/ds/processors/procedure
 
