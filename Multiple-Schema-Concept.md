@@ -1,11 +1,11 @@
-## When migrating project to XSK
+## When migrating project to Kronos
 
 When working with schemas there are 2 options:
 
 1. Import all artifacts into one schema
 2. Import all artifacts into multiple schema. In order for artifacts to be visible inside all schemas a public synonyms will be created. (one synonym for each table and view)
 
-**Currently the XSK support the second option.**
+**Currently Kronos supports the second option.**
 
 For example:
  If we import .hdbtable artifact that cntains `schemaName`, the artifatc will be createad inside that schema and a public synonym will be created with the same name as the artifact.
