@@ -1,16 +1,18 @@
 ## $.util API
 
+The util api namespace.
+
 ### Reference
 
-* SAP Help
+#### SAP Help
 
 > https://help.sap.com/doc/3de842783af24336b6305a3c0223a369/2.0.03/en-US/$.util.html
 
-* Module
+#### Module
 
-> https://github.com/SAP/xsk/tree/main/modules/api/api-xsjs/src/main/resources/META-INF/dirigible/xsk/util
+> https://github.com/codbex/codbex-kronos/tree/main/modules/api/api-xsjs/src/main/resources/META-INF/dirigible/kronos/util
 
-* Sample usage:
+#### Sample Usage
 
 ```javascript
 var util = $.util;
@@ -28,7 +30,8 @@ result += `\n convertedBuff is: ${arrayBuffer} `;
 $.response.setBody(result);
 
 ```
-* Coverage
+
+#### Coverage
 
 | Classes      | Description                                            | Status |
 |--------------|--------------------------------------------------------|:--------:|
@@ -40,18 +43,14 @@ $.response.setBody(result);
 | createUuid() | Returns a unique UUID. | String  |
 | stringify(data) | Recieves UintArray and return converted value. | String  |
 
-* Issues
+#### Unit Tests ⚠️ 
 
-> https://github.com/SAP/xsk/issues/16
+> https://github.com/codbex/codbex-kronos/tree/main/modules/engines/engine-xsjs/src/test/resources/META-INF/dirigible/test/kronos/util
 
-* Unit Tests
+#### Integration Tests ❌
 
-> https://github.com/SAP/xsk/blob/main/modules/engines/engine-xsjs/src/test/resources/test/xsk/util/util.xsjs
-
-* Integration Tests ❌
-
-### Wiki icons legend
+#### Wiki icons legend
 
 ✅ - Feature implemented and working as supposed. <br />
-:warning: - Feature partially implemented and needs to be finished. <br />
+⚠️ - Feature partially implemented and needs to be finished. <br />
 ❌ - Feature not implemented yet.
