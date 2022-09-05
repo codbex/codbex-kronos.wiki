@@ -1,18 +1,20 @@
 ## $.request API
 
-Represents the client HTTP request currently being processed. This API is used for retrieving request data from the xsk HTTP service caller.
+Represents the client HTTP request currently being processed. 
 
 ### Reference
 
-* SAP Help
+This API is used for retrieving request data from the xsk HTTP service caller.
+
+#### SAP Help
 
 > https://help.sap.com/doc/3de842783af24336b6305a3c0223a369/2.0.03/en-US/$.web.WebRequest.html
 
-* Module
+#### Module
 
-> https://github.com/SAP/xsk/blob/main/modules/api/api-xsjs/src/main/resources/META-INF/dirigible/xsk/web
+> https://github.com/codbex/codbex-kronos/tree/main/modules/api/api-xsjs/src/main/resources/META-INF/dirigible/kronos/web
 
-* Sample usage:
+#### Sample Usage
 
 ```javascript
 // defined a hardcoded users array for the example
@@ -94,7 +96,7 @@ switch($.request.method) {
 }
 ```
 
-* Coverage
+#### Coverage
 
 | Members      | Description                                            | Status |
 |--------------|--------------------------------------------------------|:--------:|
@@ -113,15 +115,11 @@ switch($.request.method) {
 |------------|-----------------------------------------------------------------|:--------:|
 | setBody()  | Sets the body of the entity.                                    |    ❌   |
 
-* Issues
+#### Unit Tests ⚠️ 
 
-> https://github.com/SAP/xsk/issues/12
+> https://github.com/codbex/codbex-kronos/tree/main/modules/engines/engine-xsjs/src/test/resources/META-INF/dirigible/test/kronos/request
 
-* Unit Tests ⚠️ 
-
-https://github.com/SAP/xsk/tree/main/modules/engines/engine-xsjs/src/test/resources/test/xsk/request/request.xsjs
-
-* Integration Tests ❌
+#### Integration Tests ❌
 
 ### Wiki icons legend
 
