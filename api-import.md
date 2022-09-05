@@ -24,13 +24,6 @@ root/
           |--lib
              |--math.xsjslib
 ```
-* Parameters:
-
-| Name  | type | Description |
-| ------------- | ------------- | ------------- |
-| package  | string  | The name of the package in which the library object is located |
-| library  | string  | The name of the library object in the repository (without the suffix .xsjslib)  |
-
 ```javascript
 // import .xsjslib to our file using $.import api ("package","library")
 //in our case package equals "sap.myapp.lib"
@@ -45,6 +38,15 @@ response.print("number is "+ square);
 response.print("devision = "+ division);
 response.print("multiply = "+ multiply);
 ```
+
+#### Coverage
+
+* Parameters:
+
+| Name  | type | Description |
+| ------------- | ------------- | ------------- |
+| package  | string  | The name of the package in which the library object is located |
+| library  | string  | The name of the library object in the repository (without the suffix .xsjslib)  |
 
 #### Unit Tests ⚠️ 
 
