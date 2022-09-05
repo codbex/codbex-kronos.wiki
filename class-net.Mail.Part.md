@@ -4,15 +4,15 @@ Class for constructing email parts.
 
 ### Reference
 
-* SAP Help
+#### SAP Help
 
 > https://help.sap.com/doc/3de842783af24336b6305a3c0223a369/2.0.03/en-US/$.net.Mail.Part.html
 
-* Module
+#### Module
 
-> https://github.com/SAP/xsk/tree/main/modules/api/api-xsjs/src/main/resources/xsk/net
+> https://github.com/codbex/codbex-kronos/tree/main/modules/api/api-xsjs/src/main/resources/META-INF/dirigible/kronos/net
 
-* Sample usage:
+#### Sample Usage
 
 ```javascript
 var files = require("io/v4/files");
@@ -76,15 +76,13 @@ let returnValue = mail.send(mailConfig);
 $.response.setBody(JSON.stringify(returnValue));
 ```
 
+#### Coverage
+
 * new Part(PartObject)
 
 | Name	| Type | Argument | Description |
 |-------|------|----------|-------------|
 | PartObject | object | optional | JS object containing elements of a Part in JSON format. |
-
-
-* Coverage
-
 
 | Members    | Type | Description                                                     | Status |
 |------------|------|-----------------------------------------------------------------|:------:|
@@ -99,19 +97,14 @@ $.response.setBody(JSON.stringify(returnValue));
 | text | string | Property used for initializing "text" property of the text $.net.Mail.Part object. | ✅ |
 | type | string | Property used for initializing "type" property of the $.net.Mail.Part object. If this property is not set, the part will not be set. It should be one of the following: $.net.Mail.Part.TYPE_TEXT $.net.Mail.Part.TYPE_ATTACHMENT $.net.Mail.Part.TYPE_INLINE | ✅ |
 
+#### Unit Tests ⚠️ 
 
-* Issues
+> https://github.com/codbex/codbex-kronos/tree/main/modules/engines/engine-xsjs/src/test/resources/META-INF/dirigible/test/kronos/net
 
-> https://github.com/SAP/xsk/issues/19
+#### Integration Tests ❌
 
-* Unit Tests
-
-> https://github.com/SAP/xsk/tree/main/modules/engines/engine-xsjs/src/test/resources/test/xsk/net/net.xsjs
-
-* Integration Tests ❌
-
-### Wiki icons legend
+#### Wiki icons legend
 
 ✅ - Feature implemented and working as supposed. <br />
-:warning: - Feature partially implemented and needs to be finished. <br />
+⚠️ - Feature partially implemented and needs to be finished. <br />
 ❌ - Feature not implemented yet.
