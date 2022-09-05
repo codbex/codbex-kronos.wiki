@@ -6,7 +6,7 @@ The information on how to develop the design-time data-persistence function mode
 
 #### SAP Help
 
-> https://help.sap.com/docs/SAP_HANA_PLATFORM/52715f71adba4aaeb480d946c742d1f6/b610dcddb55b47398320bd2e160efaa0.html?
+> https://help.sap.com/docs/SAP_HANA_PLATFORM/52715f71adba4aaeb480d946c742d1f6/b610dcddb55b47398320bd2e160efaa0.html
 
 #### Example Artifact Code
 ```sql
