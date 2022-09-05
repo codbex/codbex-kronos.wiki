@@ -4,15 +4,15 @@ Class for sending $.net.Mail objects via SMTP connection.
 
 ### Reference
 
-* SAP Help
+#### SAP Help
 
 > https://help.sap.com/doc/3de842783af24336b6305a3c0223a369/2.0.03/en-US/$.net.SMTPConnection.html
 
-* Module
+#### Module
 
-> https://github.com/SAP/xsk/tree/main/modules/api/api-xsjs/src/main/resources/xsk/net
+> https://github.com/codbex/codbex-kronos/tree/main/modules/api/api-xsjs/src/main/resources/META-INF/dirigible/kronos/net
 
-* Sample usage:
+#### Sample Usage
 
 ```javascript
 var net = $.net
@@ -49,8 +49,7 @@ let returnValue = smtp.send(mail);
 $.response.setBody(JSON.stringify(returnValue));
 ```
 
-* Coverage
-
+#### Coverage
 
 | Methods    | Return Type | Description                                                     | Status |
 |------------|-------------|-----------------------------------------------------------------|:--------:|
@@ -58,19 +57,14 @@ $.response.setBody(JSON.stringify(returnValue));
 | isClosed() | boolean | Mocked. The SMTP Connection is always closed. | ✅ |
 | send(Mail) | void | Accepts and sends the net.Mail class.| ✅ |
 
+#### Unit Tests ⚠️ 
 
-* Issues
+> https://github.com/codbex/codbex-kronos/tree/main/modules/engines/engine-xsjs/src/test/resources/META-INF/dirigible/test/kronos/net
 
-> https://github.com/SAP/xsk/issues/19
+#### Integration Tests ❌
 
-* Unit Tests
-
-> https://github.com/SAP/xsk/tree/main/modules/engines/engine-xsjs/src/test/resources/test/xsk/net/net.xsjs
-
-* Integration Tests ❌
-
-### Wiki icons legend
+#### Wiki icons legend
 
 ✅ - Feature implemented and working as supposed. <br />
-:warning: - Feature partially implemented and needs to be finished. <br />
+⚠️ - Feature partially implemented and needs to be finished. <br />
 ❌ - Feature not implemented yet.
