@@ -4,7 +4,7 @@ Represents the client HTTP request currently being processed.
 
 ### Reference
 
-This API is used for retrieving request data from the xsk HTTP service caller.
+This API is used for retrieving request data from the kronos HTTP service caller.
 
 #### SAP Help
 
