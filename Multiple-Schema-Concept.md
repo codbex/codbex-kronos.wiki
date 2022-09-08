@@ -1,5 +1,3 @@
-## When migrating project to Kronos
-
 When working with schemas currently there are 2 options:
 
 1. Import all artifacts into one schema.
