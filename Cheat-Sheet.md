@@ -34,7 +34,7 @@ If you want to use a HotSwap enabled JDK:
 
 `docker build -t ghcr.io/codbex/kronos --build-arg JDK_TYPE=hotswap-jdk --build-arg USE_HOTSWAP_JDK .`
 
-> Using a HotSwap enabled JVM like TravaOpenJDK enables you to patch Java code while still debugging. Additional info if using IntelliJ could be found [here](https://www.jetbrains.com/help/idea/altering-the-program-s-execution-flow.html#reload_classes). Have in mind the HotSwap limitations described there should not exist in the XSK as the hotswap-jdk configuration in Docker uses a Dynamic Code Evolution VM by default.
+> Using a HotSwap enabled JVM like TravaOpenJDK enables you to patch Java code while still debugging. Additional info if using IntelliJ could be found [here](https://www.jetbrains.com/help/idea/altering-the-program-s-execution-flow.html#reload_classes). Have in mind the HotSwap limitations described there should not exist in the **Kronos** as the hotswap-jdk configuration in Docker uses a Dynamic Code Evolution VM by default.
 
 ## Clean Up **Kronos** Database
 
