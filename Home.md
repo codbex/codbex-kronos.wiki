@@ -43,7 +43,7 @@ Provide XS Classic compatibility development tools and runtime stack for existin
 
 ### Projects migration
 * [Multiple Schema Concept](Multiple-Schema-Concept)
-* [Dev process for importing a customer project](Dev-process-for-importing-a-customer-project)
+* [Importing a Project](importing-a-project)
 
 ### Troubleshooting Guide
 
