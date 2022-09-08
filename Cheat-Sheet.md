@@ -98,21 +98,35 @@ It will be used when showing xml related data, for example as `*.xsodata`.
 
 ## Integration Tests
 
-- Main focus is to test against **PostgreSQL**, **MySQL** and **SAP HANA Cloud**.
-- There is a specific name pattern for each integration test (ending in ITTest).
-- The **itests** profile is to be run as follows:
-    ```
-    mvn verify -P itests -Dhana.url="jdbcUrl" -Dhana.username="jdbcUsername" -Dhana.password="jdbcPassword"
-    ```
-    > _**Note** that you have to provide the credentials of your own HANA Cloud instance and more importantly to wrap them in quotes! Otherwise you might not be able to connect to the db instance due some special characters in respective db properties._
+The main focus is to test `HDB` and `XS` related artifacts with different end-to-end scenarios against **PostgreSQL**, **MySQL** and **SAP HANA Cloud**.
 
-- To find more details about an `Insufficient Privileges Error` execute the following stored procedure:
+### engine-hdb tests
 
-    ```sql
-    call SYS.GET_INSUFFICIENT_PRIVILEGE_ERROR_DETAILS ('<ERROR-GUID>', ?) 
-    ```
+Allow testing `HDB` related artefacts to the specified database by synchronizing and asserting if they are created, updated or deleted.
 
-    > _**Note:** Before executing the command, replace the `<ERROR-GUID>` placeholder._
+### application tests
+
+Allow testing custom defined and sample applications which include both `HDB` and `XS` related artifacts by making http calls to the services the applications provide and asserting the returned data. 
+
+### ui tests
+
+Allow testing ui invoked operations.
+
+---
+
+The **itests** profile is to be run as follows:
+    
+`mvn verify -P itests -Dhana.url="jdbcUrl" -Dhana.username="jdbcUsername" -Dhana.password="jdbcPassword"`
+    
+> _**Note** that you have to provide the credentials of your own HANA Cloud instance and more importantly to wrap them in quotes! Otherwise you might not be able to connect to the db instance due some special characters in respective db properties._
+
+To find more details about an `Insufficient Privileges Error` execute the following stored procedure:
+
+```sql
+call SYS.GET_INSUFFICIENT_PRIVILEGE_ERROR_DETAILS ('<ERROR-GUID>', ?) 
+```
+
+> _**Note:** Before executing the command, replace the `<ERROR-GUID>` placeholder._
 
 ## Create Delivery Units
 
