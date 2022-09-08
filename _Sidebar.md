@@ -9,8 +9,8 @@
 * [Samples](Samples)
 ## Tips & Tricks
 * [Cheat Sheet](cheat-sheet)
+* [HANA Trial](HANA-Trial)
 ## Infrastructure
-* [Trial Landscape](Trial-Landscape)
 * [Release Process](Release-Process)
 * [Release Notes](Release-Notes)
 ## Troubleshooting Guide
