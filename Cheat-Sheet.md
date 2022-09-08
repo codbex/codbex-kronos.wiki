@@ -1,5 +1,5 @@
 - [Docker Build & Push](#docker-build--push)
-- [Clean up XSK database](#clean-up-xsk-database)
+- [Clean Up Kronos Database](#clean-up-kronos-database)
 - [Chrome Extensions](#chrome-extensions)
 - [Integration Tests](#integration-tests)
 - [Create Delivery Units](#create-delivery-units)
@@ -10,36 +10,33 @@
 
     ```
     cd releng/server
-    docker build -t dirigiblelabs/xsk .
-    docker push dirigiblelabs/xsk
+    docker build -t ghcr.io/codbex/kronos .
+    docker push ghcr.io/codbex/kronos
     ```
 
 - Cloud Foundry:
 
     ```
     cd releng/sap-cf
-    docker build -t dirigiblelabs/xsk-cf .
-    docker push dirigiblelabs/xsk-cf
+    docker build -t ghcr.io/codbex/kronos-cf .
+    docker push ghcr.io/codbex/kronos-cf
     ```
 
 - Kyma:
 
     ```
     cd releng/sap-kyma
-    docker build -t dirigiblelabs/xsk-kyma . 
-    docker push dirigiblelabs/xsk-kyma
+    docker build -t ghcr.io/codbex/kronos-kyma . 
+    docker push ghcr.io/codbex/kronos-kyma
     ```
 
-- Developer - if you want to use a HotSwap enabled JDK:
+If you want to use a HotSwap enabled JDK:
 
-    ```
-    cd releng/developer
-    docker build -t dirigiblelabs/xsk --build-arg JDK_TYPE=hotswap-jdk --build-arg USE_HOTSWAP_JDK .
-    ```
+`docker build -t ghcr.io/codbex/kronos --build-arg JDK_TYPE=hotswap-jdk --build-arg USE_HOTSWAP_JDK .`
 
-    > Using a HotSwap enabled JVM like TravaOpenJDK enables you to patch Java code while still debugging. Additional info if using IntelliJ could be found [here](https://www.jetbrains.com/help/idea/altering-the-program-s-execution-flow.html#reload_classes). Have in mind the HotSwap limitations described there should not exist in the XSK as the hotswap-jdk configuration in Docker uses a Dynamic Code Evolution VM by default.
+> Using a HotSwap enabled JVM like TravaOpenJDK enables you to patch Java code while still debugging. Additional info if using IntelliJ could be found [here](https://www.jetbrains.com/help/idea/altering-the-program-s-execution-flow.html#reload_classes). Have in mind the HotSwap limitations described there should not exist in the XSK as the hotswap-jdk configuration in Docker uses a Dynamic Code Evolution VM by default.
 
-## Clean up XSK database
+## Clean Up **Kronos** Database
 
 ```sql
 DROP VIEW DIRIGIBLE_DISCUSSIONS_BOARD_RATING;
@@ -84,14 +81,14 @@ DROP TABLE QUARTZ_SIMPROP_TRIGGERS;
 DROP TABLE QUARTZ_TRIGGERS;
 DROP TABLE QUARTZ_JOB_DETAILS;
 
-DROP TABLE XSK_DATA_STRUCTURES;
-DROP TABLE XSK_IMPORTED_CSV_RECORDS;
-DROP TABLE XSK_JOBS;
-DROP TABLE XSK_ODATA;
-DROP TABLE XSK_PRIVILEGES;
-DROP TABLE XSK_SECURE_STORE_LIST;
-DROP TABLE XSK_SECURITY_ACCESS;
-DROP TABLE XSK_TABLE_IMPORT_TO_CSV;
+DROP TABLE KRONOS_DATA_STRUCTURES;
+DROP TABLE KRONOS_IMPORTED_CSV_RECORDS;
+DROP TABLE KRONOS_JOBS;
+DROP TABLE KRONOS_ODATA;
+DROP TABLE KRONOS_PRIVILEGES;
+DROP TABLE KRONOS_SECURE_STORE_LIST;
+DROP TABLE KRONOS_SECURITY_ACCESS;
+DROP TABLE KRONOS_TABLE_IMPORT_TO_CSV;
 ```
 
 ## Chrome Extensions
@@ -128,7 +125,7 @@ A delivery unit (DU) is a group of transportable packages that contain objects u
 To create a delivery unit with the SAP HANA Application Lifecycle Management, you must ensure the following prerequisites are met:
 You have access to an SAP HANA system.
 You have the privileges granted by a role based on the SAP HANA sap.hana.xs.lm.roles::Administrator user role template.
-The vendor ID is defined for the DU; the vendor ID defines the repository namespace in which the new DU resides.
+The vendor ID is defined for the DU. The vendor ID defines the repository namespace in which the new DU resides.
 
 ### Context
 
@@ -137,14 +134,16 @@ You use a DU to transport the design-time objects that are stored in the SAP HAN
 ### Procedure
 
 **1. Open SAP HANA Application Lifecycle Management.**
+
 SAP HANA Application Lifecycle Management is available on the SAP HANA XS Web server at the following URL: http://<WebServerHost>:80<SAPHANAinstance>/sap/hana/XS/lm
 
 ![](https://user-images.githubusercontent.com/12174161/132681639-6b26dd88-f2ca-43c2-858e-ce3bef2155d3.png)
 
 **2. Choose the PRODUCTS tab.**
-   Choose the Delivery Units tab.
 
-   Choose Create.
+**3. Choose the Delivery Units tab.**
+
+**4. Choose Create.**
 
    The New Delivery Unit dialog box appears.
 ![](https://user-images.githubusercontent.com/12174161/132681635-408a0e35-7dac-4945-8fe3-9ee23c6552ec.png)
@@ -167,11 +166,13 @@ SAP HANA Application Lifecycle Management is available on the SAP HANA XS Web se
 
    * Version
 
-   Version numbers must take the form “#.#.#”, for example, 1.0.5, where:
-1 = the DU version number
-0 = the support package version (if required)
-5 = the patch version (if required)
-##Note
+Version numbers must take the form “#.#.#”, for example, 1.0.5, where:
+- 1 = the DU version number
+- 0 = the support package version (if required)
+- 5 = the patch version (if required)
+
+### Note
+
 The numbers you enter here refer to the application component that you are developing; the numbers do not refer to the patch or service-pack level deployed on the SAP HANA server.
 Choose Create.
 The new delivery unit is added to the SAP HANA repository in the namespace specified by the vendor ID and the application path.
