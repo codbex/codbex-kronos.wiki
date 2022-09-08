@@ -41,7 +41,7 @@ Provide XS Classic compatibility development tools and runtime stack for existin
 * [Release Notes](Release-Notes)
 
 
-### Projects migration
+### Migrating Projects
 * [Multiple Schema Concept](Multiple-Schema-Concept)
 * [Importing a Project](importing-a-project)
 
