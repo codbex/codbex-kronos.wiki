@@ -45,6 +45,3 @@ Provide XS Classic compatibility development tools and runtime stack for existin
 * [Multiple Schema Concept](Multiple-Schema-Concept)
 * [Importing a Project](importing-a-project)
 
-### Troubleshooting Guide
-
-* [Guide](Troubleshooting-Guide)
