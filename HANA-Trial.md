@@ -35,6 +35,44 @@
 
 ## Create HANA DB Instance
 
+1. Go to your HANA trial home page.
+
+![db-1](https://user-images.githubusercontent.com/36267628/190999546-41e61159-da2a-4ded-adb2-526769060d8d.PNG)
+
+2. Click on the `trial` subaccount.
+
+![db-2](https://user-images.githubusercontent.com/36267628/190999707-683a442a-df93-4afd-8d04-950c3a94b457.PNG)
+
+3. Click on the `dev` space.
+
+![db-3](https://user-images.githubusercontent.com/36267628/190999849-6fad92fb-35f0-4cbe-baef-1011510be5a8.PNG)
+
+4. Go to the `SAP Hana Cloud` tab from the menu on the left.
+
+![db-4](https://user-images.githubusercontent.com/36267628/191000069-0fe66a17-6124-4a91-b3de-7d8c89a1d86a.PNG)
+
+5. Click on the `Create` button and select `SAP Hana Database`.
+
+![db-5](https://user-images.githubusercontent.com/36267628/191000632-214d4a93-6cd1-4d5d-9bc1-3c2e33a6fdeb.PNG)
+
+6. Select `SAP HANA Cloud, SAP HANA Database` for type and continue.
+
+![db-6](https://user-images.githubusercontent.com/36267628/191000780-4bb56ac7-d4d8-400c-bd55-aaff319b4310.PNG)
+
+7. Fill up the instance name and password fields.
+
+![db-7](https://user-images.githubusercontent.com/36267628/191001122-590c0d10-d3a1-4040-80af-0f79604575f2.PNG)
+
+8. Adjust memory size and proceed.
+
+![db-8](https://user-images.githubusercontent.com/36267628/191001275-77c62099-40fb-469d-8560-41485e97b5df.PNG)
+
+9. Decide what connection to allow.
+
+![db-9](https://user-images.githubusercontent.com/36267628/191001399-e7da85dc-8608-406f-a2da-140d8d18f4a9.PNG)
+
+10. Review and create instance. It could take some minutes for the new db instance to be ready.
+
 ## Note
 The free HANA DB instance requires to be manually started every day!
 
